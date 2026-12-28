@@ -35,3 +35,18 @@ Result: 76 writes, 76 reads, 0 errors.
 
 ## EDA Playground
 Link: https://edaplayground.com/x/dsp7
+
+## Physical Design (RTL to GDSII)
+
+- Tool: OpenLane 1.0.2, SkyWater 130 nm PDK
+- Files: `config.json`, `async_fifo.sdc`
+- Clocks: wclk 10 ns, rclk 14 ns (asynchronous)
+- Die area: 200 x 200 µm
+- Magic DRC violations: 0
+- LVS: clean
+- Setup/hold violations (typical corner): none
+- Antenna violations: 1 (reduced from 4 using diode insertion)
+
+Note: `design.sv` was saved as `src/async_fifo.v` for the OpenLane run.
+
+![Layout](layout.png)
